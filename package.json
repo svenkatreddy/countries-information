@@ -34,5 +34,13 @@
     "mocha": "^12.0.3",
     "csv-parse": "^7.0.3",
     "csv-stringify": "^6.9.0"
+  },
+  "files": [
+    "index.js",
+    "data"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
   }
 }
